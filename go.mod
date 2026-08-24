@@ -4,6 +4,6 @@ go 1.18
 
 require (
 	github.com/gorilla/context v1.1.1
-	github.com/gorilla/websocket v1.5.0
+	github.com/gorilla/websocket v1.5.3
 	github.com/mbarbita/go-cfgutils v0.1.1
 )
